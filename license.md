@@ -170,4 +170,4 @@ running the loader without administrator rights, or from another overlay
 
 ---
 
-*nba-2k24-companion-pack · Updated 2026-12-15 · Shared under the MIT License*
+*nba-2k24-companion-pack · Updated 2026-12-16 · Shared under the MIT License*
